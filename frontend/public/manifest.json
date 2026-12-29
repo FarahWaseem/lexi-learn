@@ -1,0 +1,32 @@
+{
+  "name": "LexiLearn - English Learning App",
+  "short_name": "LexiLearn",
+  "description": "Learn English through interactive lessons and practice",
+  "icons": [
+    {
+      "src": "/pwa-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/pwa-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/Logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#22c55e",
+  "background_color": "#ffffff",
+  "categories": ["education", "productivity"],
+  "lang": "en"
+}
